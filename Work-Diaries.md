@@ -15,7 +15,7 @@ Please try and add your weekly entries to the wiki by Sunday of each week.
 
 [Markdown Basics](https://help.github.com/articles/markdown-basics/)  
 
-[Matt]  
-[Jason]  
-[Michael]  
-[Steven]
+[Matt](https://github.com/mKingUOW/222Project/wiki/Work-Diary---Matt)  
+[Jason](https://github.com/mKingUOW/222Project/wiki/Work-Diary---Jason)  
+[Michael](https://github.com/mKingUOW/222Project/wiki/Work-Diary---Michael)  
+[Steven](https://github.com/mKingUOW/222Project/wiki/Work-Diary---Steven)
